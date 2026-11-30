@@ -1,6 +1,6 @@
 # GatePass API
 
-API RESTful desenvolvida em Java com Spring Boot e MySQL para registro, consulta, atualização e exclusão (CRUD) de visitas.
+API RESTful desenvolvida em Java com Spring Boot e MySQL para registro, consulta, atualização e CRUD de visitas.
 
 ## Tecnologias Utilizadas
 
@@ -10,6 +10,7 @@ API RESTful desenvolvida em Java com Spring Boot e MySQL para registro, consulta
 * **Lombok**
 * **SpringDoc OpenAPI (Swagger UI)**
 * **Maven**
+* *Bruno**
 
 ## Estrutura do Projeto
 
