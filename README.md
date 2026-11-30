@@ -10,7 +10,7 @@ API RESTful desenvolvida em Java com Spring Boot e MySQL para registro, consulta
 * **Lombok**
 * **SpringDoc OpenAPI (Swagger UI)**
 * **Maven**
-* *Bruno**
+* *Bruno*
 
 ## Estrutura do Projeto
 
