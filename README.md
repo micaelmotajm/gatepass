@@ -1,6 +1,6 @@
 # GatePass API
 Aluno: José Micael Mota Chagas
-Matrícula: 2423345
+ Matrícula: 2423345
 
 API RESTful desenvolvida em Java com Spring Boot e MySQL para registro, consulta, atualização e CRUD de visitas.
 
